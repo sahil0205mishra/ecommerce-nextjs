@@ -1,0 +1,8 @@
+<svg width="600" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="600" fill="#E74C3C"/>
+  <ellipse cx="300" cy="300" rx="120" ry="80" fill="#C0392B" stroke="#922B21" stroke-width="3"/>
+  <ellipse cx="300" cy="300" rx="100" ry="60" fill="#ECF0F1"/>
+  <rect x="280" y="280" width="40" height="40" fill="#2C3E50"/>
+  <text x="300" y="450" font-family="Arial" font-size="24" fill="white" text-anchor="middle">SMARTWATCH</text>
+  <text x="300" y="480" font-family="Arial" font-size="18" fill="white" text-anchor="middle">Electronics</text>
+</svg> 

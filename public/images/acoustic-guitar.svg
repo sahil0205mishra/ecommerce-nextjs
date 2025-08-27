@@ -1,0 +1,8 @@
+<svg width="600" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="600" fill="#8B4513"/>
+  <circle cx="300" cy="200" r="80" fill="#D2691E" stroke="#654321" stroke-width="3"/>
+  <rect x="280" y="280" width="40" height="200" fill="#654321"/>
+  <rect x="200" y="480" width="200" height="20" fill="#654321"/>
+  <text x="300" y="350" font-family="Arial" font-size="24" fill="white" text-anchor="middle">ACOUSTIC GUITAR</text>
+  <text x="300" y="380" font-family="Arial" font-size="18" fill="white" text-anchor="middle">Music</text>
+</svg> 

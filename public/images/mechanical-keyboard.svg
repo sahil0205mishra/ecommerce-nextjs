@@ -1,0 +1,17 @@
+<svg width="600" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="600" fill="#E74C3C"/>
+  <rect x="100" y="250" width="400" height="120" fill="#C0392B" stroke="#922B21" stroke-width="3"/>
+  <rect x="110" y="260" width="25" height="25" fill="white" stroke="#BDC3C7" stroke-width="1"/>
+  <rect x="145" y="260" width="25" height="25" fill="white" stroke="#BDC3C7" stroke-width="1"/>
+  <rect x="180" y="260" width="25" height="25" fill="white" stroke="#BDC3C7" stroke-width="1"/>
+  <rect x="215" y="260" width="25" height="25" fill="white" stroke="#BDC3C7" stroke-width="1"/>
+  <rect x="250" y="260" width="25" height="25" fill="white" stroke="#BDC3C7" stroke-width="1"/>
+  <rect x="285" y="260" width="25" height="25" fill="white" stroke="#BDC3C7" stroke-width="1"/>
+  <rect x="320" y="260" width="25" height="25" fill="white" stroke="#BDC3C7" stroke-width="1"/>
+  <rect x="355" y="260" width="25" height="25" fill="white" stroke="#BDC3C7" stroke-width="1"/>
+  <rect x="390" y="260" width="25" height="25" fill="white" stroke="#BDC3C7" stroke-width="1"/>
+  <rect x="425" y="260" width="25" height="25" fill="white" stroke="#BDC3C7" stroke-width="1"/>
+  <rect x="460" y="260" width="25" height="25" fill="white" stroke="#BDC3C7" stroke-width="1"/>
+  <text x="300" y="400" font-family="Arial" font-size="24" fill="white" text-anchor="middle">MECHANICAL KEYBOARD</text>
+  <text x="300" y="430" font-family="Arial" font-size="18" fill="white" text-anchor="middle">Electronics</text>
+</svg> 

@@ -1,0 +1,9 @@
+<svg width="600" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="600" fill="#27AE60"/>
+  <rect x="100" y="300" width="300" height="150" fill="#229954" stroke="#1E8449" stroke-width="3"/>
+  <rect x="400" y="200" width="150" height="250" fill="#229954" stroke="#1E8449" stroke-width="3"/>
+  <rect x="100" y="280" width="300" height="20" fill="#229954" stroke="#1E8449" stroke-width="3"/>
+  <rect x="400" y="180" width="150" height="20" fill="#229954" stroke="#1E8449" stroke-width="3"/>
+  <text x="300" y="500" font-family="Arial" font-size="24" fill="white" text-anchor="middle">L-SHAPED SOFA</text>
+  <text x="300" y="530" font-family="Arial" font-size="18" fill="white" text-anchor="middle">Home</text>
+</svg> 
